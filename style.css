@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  transition: background-image 1s ease, background-color 1s ease;
+  color: white;
+}
+
+.container {
+  padding-top: 20%;
+}
+
+.morning {
+  background-image: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  color: #333;
+}
+
+.afternoon {
+  background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  color: #333;
+}
+
+.night {
+  background-image: url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+}
+
+.dark-mode {
+  background-color: #121212;
+  background-image: none !important;
+  color: #f0f0f0;
+}
